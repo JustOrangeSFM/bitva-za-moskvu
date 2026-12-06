@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Битва за Москву в искусстве и документах (1941–1942) — Цифровой архив</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-active-tab="home">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" data-tab-target="home">
+        <span class="logo-badge">1941–1942</span>
+        <span>Цифровой архив</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#home" class="nav-link active" data-tab-target="home">Главная и хронология</a>
+        <a href="#archive" class="nav-link" data-tab-target="archive">Архив и мультимедиа</a>
+        <a href="#map" class="nav-link" data-tab-target="map">Карта</a>
+        <a href="#heroes" class="nav-link" data-tab-target="heroes">Герои, техника и источники</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-viewport">
+    <div id="view-home" class="page-view active" data-view="home">
+      <section class="hero">
+	  <br>
+        <div class="container">
+          <h1>Битва за Москву в искусстве и фронтовых документах 1941–1942 гг.</h1>
+          <p class="hero-subtitle">
+            Собрание фронтовой лирики, живописи, кинохроники и газетных публикаций периода обороны столицы.
+          </p>
+          <br>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" data-tab-target="archive">Открыть цифровой архив</button>
+            <button type="button" class="btn btn-outline" data-tab-target="map">Перейти к карте событий</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Хронология создания произведений и публикаций</h2>
+            <p>Ключевые вехи рождения фронтовой лирики, живописи, кинохроники и печати осенью 1941 — зимой 1942 гг.</p>
+          </div>
+          <div id="timeline-container" class="timeline"></div>
+        </div>
+      </section>
+    </div>
+
+    <div id="view-archive" class="page-view" data-view="archive" hidden>
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Цифровой архив: произведения и периодика 1941–1942 гг.</h2>
+            <p>Нажмите на любую строку описи, чтобы открыть архивную справку, репродукцию, текст документа и ссылку на первоисточник.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Фильтр архива">
+            <button type="button" class="filter-btn active" data-filter="all">Все материалы</button>
+            <button type="button" class="filter-btn" data-filter="painting">Живопись</button>
+            <button type="button" class="filter-btn" data-filter="music">Поэзия и музыка</button>
+            <button type="button" class="filter-btn" data-filter="cinema">Кинохроника</button>
+            <button type="button" class="filter-btn" data-filter="docs">Документы и печать 1941–1942</button>
+          </div>
+
+          <div id="archive-grid" class="archive-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Мультимедийный зал</h2>
+            <p>Архивная аудиозапись фронтовой песни 1942 года и документальная лента Центральной студии документальных фильмов.</p>
+          </div>
+
+          <div class="media-grid">
+            <article class="card">
+              <span class="tag">Фронтовая песня · 1942</span>
+              <h3>«В землянке» (муз. К. Листова, сл. А. Суркова)</h3>
+              <p>Лирический фронтовой вальс, впервые прозвучавший в феврале 1942 года в редакции газеты «Фронтовая правда».</p>
+              <div class="audio-controls">
+                <audio id="song-audio" controls preload="metadata" style="width: 100%;">
+                  <source src="assets/v-zemlyanke.mp3" type="audio/mpeg">
+                  Ваш браузер не поддерживает воспроизведение аудио.
+                </audio>
+              </div>
+              <p class="status-text">Архивная запись: «В землянке» (муз. К. Листова, сл. А. Суркова)</p>
+            </article>
+
+                       <article class="card">
+              <span class="tag">Кинохроника ЦСДФ · 1942</span>
+              <h3>«Разгром немецких войск под Москвой» (выпуск 18.02.1942)</h3>
+              <p>Лента режиссёров Л. Варламова и И. Копалина, снятая 15 фронтовыми операторами на передовой и удостоенная первой в СССР премии «Оскар» (1943).</p>
+              
+              <div class="video-embed">
+               <iframe src="https://vk.ru/video_ext.php?oid=-161606208&id=456239324&hd=1" width="640" height="360" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;" frameborder="0" allowfullscreen></iframe>
+              </div>
+
+              <blockquote class="mini-quote">
+                «Операторы снимали в боевых порядках наступающих частей, делили с бойцами все тяготы суровой зимы 1941–1942 годов».
+                <cite>— Из воспоминаний режиссёра Ильи Копалина</cite>
+              </blockquote>
+              <button type="button" class="btn btn-outline" data-open-modal="razgrom">Открыть архивную карточку ЦСДФ →</button>
+            </article>
+
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="view-map" class="page-view" data-view="map" hidden>
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Интерактивная карта создания произведений</h2>
+            <p>Нажмите на отметку на схеме, чтобы узнать, какие произведения создавались на этих рубежах.</p>
+          </div>
+
+          <div class="map-layout">
+            <div class="map-canvas">
+              <img src="assets/map.jpg" alt="Схема № 45. Контрнаступление советских войск под Москвой" class="map-img">
+              <div id="map-pins"></div>
+            </div>
+            <aside id="map-details" class="map-details" aria-live="polite"></aside>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="view-heroes" class="page-view" data-view="heroes" hidden>
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Герои и создатели фронтового искусства</h2>
+            <p>Поэты, композиторы, художники и кинооператоры, сражавшиеся в рядах защитников Москвы.</p>
+          </div>
+          <div id="heroes-grid" class="media-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Техника и вооружение фронтовых корреспондентов</h2>
+            <p>Камеры, походные типографии и звукозаписывающая аппаратура, с которыми военкоры работали на передовой.</p>
+          </div>
+          <div id="tech-grid" class="media-grid"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Источники и литература</h2>
+            <p>Музейные коллекции, фронтовая периодика 1941–1942 гг. и исторические порталы, использованные при подготовке материалов.</p>
+          </div>
+          <ol id="sources-list" class="sources-list"></ol>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Конкурс «Страницы народного подвига. Битва за Москву»</strong>
+        <p>Колледж информатики и программирования Финансового университета (КИПФИН), 2026 г.</p>
+      </div>
+      <div>
+        <p>Выполнил: студент группы 2ОИБАС-1925 Филимонов Никита Сергеевич</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="item-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Закрыть окно" data-close-modal>&times;</button>
+      <span id="modal-category" class="tag"></span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-meta" class="meta"></p>
+
+      <figure id="modal-figure" class="modal-figure" hidden>
+        <img id="modal-img" src="" alt="">
+        <figcaption id="modal-caption"></figcaption>
+      </figure>
+
+      <div id="modal-art" class="modal-art" hidden></div>
+      <p id="modal-desc"></p>
+      <blockquote id="modal-quote" class="hero-quote"></blockquote>
+
+      <p style="margin-top: 16px;">
+        <strong>Первоисточник:</strong>
+        <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" style="color: var(--accent);"></a>
+      </p>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
